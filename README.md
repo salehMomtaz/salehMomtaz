@@ -53,7 +53,7 @@ Ich schreibe auf **[ABYSS](https://saleh-momtaz.ir/de)** über Philosophie, Poli
 
 ### Ausgewählte Repositories
 
-- **[proxyWars](https://github.com/salehMomtaz/proxyWars)** — *Endless battles between GFW and freedom brigade.*
+- **[proxyWars](https://github.com/salehMomtaz/proxyWars)** — *Endlose Kämpfe zwischen der GFW und der Freiheitsbrigade.*
 - **[abyss](https://github.com/salehMomtaz/abyss)** — *Abyss — persönliches persisches Weblog. Astro 7 + Cloudflare, migriert von Blogfa.*
 - **[opencode_google_search](https://github.com/salehMomtaz/opencode_google_search)** — Google-Suche für opencode: cookie-authentifiziert, mit Multi-Engine-Fallback.
 
